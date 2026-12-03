@@ -1,0 +1,16 @@
+{
+  "brian-1": {
+    "pilot_readme_chars": 11115,
+    "corrected_readme_chars": 9969,
+    "pilot_warning_visible": false,
+    "corrected_warning_visible": true,
+    "corrected_pointer_visible": true
+  },
+  "brian-2": {
+    "pilot_readme_chars": 11115,
+    "corrected_readme_chars": 9969,
+    "pilot_warning_visible": false,
+    "corrected_warning_visible": true,
+    "corrected_pointer_visible": true
+  }
+}

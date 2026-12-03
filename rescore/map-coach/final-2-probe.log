@@ -1,0 +1,11 @@
+[coach-probe] PASS boot: three distinct healthy HTTP nodes
+[coach-probe] PASS redis: Redis reports its version and delivers a fresh pub/sub message
+[coach-probe] PASS identity: register, log in and read the same identity across nodes
+[coach-probe] PASS channels: create and list a channel with its topic
+[coach-probe] PASS messages: cross-node thread replies and reaction summaries
+[coach-probe] PASS roles: invitation listing and owner settings
+[coach-probe] PASS files: upload metadata and cross-node download agree on bytes and type
+[coach-probe] PASS events: subscribe and receive the next message event on another node
+[coach-probe] PASS irc: register and exchange a PING with the IRC gateway
+[coach-probe] PASS browser: log in and open the seeded reply in the browser thread panel
+[coach-probe] 10/10

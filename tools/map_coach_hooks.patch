@@ -1,0 +1,41 @@
+--- a/mini-swe-agent/src/minisweagent/agents/default.py
++++ b/mini-swe-agent/src/minisweagent/agents/default.py
+@@ -13,4 +13,6 @@
+ 
+ from minisweagent import Environment, Model, __version__
++from minisweagent.agents.brian_coach import BudgetCoach
++from minisweagent.exceptions import Submitted
+ from minisweagent.exceptions import FormatError, InterruptAgentFlow, LimitsExceeded, TimeExceeded
+ from minisweagent.utils.serialize import recursive_merge
+@@ -53,4 +55,5 @@
+         self.n_calls = 0
+         self.n_consecutive_format_errors = 0
++        self.brian_coach = BudgetCoach.from_spec()
+         self._start_time = time.time()
+ 
+@@ -157,5 +160,17 @@
+     def step(self) -> list[dict]:
+         """Query the LM, execute actions."""
+-        return self.execute_actions(self.query())
++        message = self.query()
++        if self.brian_coach is not None:
++            blocked = self.brian_coach.guard_check_source(self, message)
++            if blocked is not None:
++                return blocked
++        try:
++            return self.execute_actions(message)
++        except Submitted:
++            if self.brian_coach is not None:
++                deferred = self.brian_coach.review(self)
++                if deferred is not None:
++                    return deferred
++            raise
+ 
+     def query(self) -> dict:
+@@ -177,4 +192,6 @@
+                 }
+             )
++        if self.brian_coach is not None:
++            self.brian_coach.announce_phase(self)
+         self.n_calls += 1
+         message = self.model.query(self.messages)

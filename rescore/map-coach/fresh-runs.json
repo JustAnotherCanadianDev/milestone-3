@@ -1,0 +1,641 @@
+{
+  "shreya_base_commit": "527e49c8a5ea57c7f9a044b04a58d5c3c90f580e",
+  "staff_m3_commit": "671fdec53275e8e13273c7bc71e19b8ec1f7c8da",
+  "pilot_bundle_commit": "f5f471bf1f85d26e1cf6a69d02e35fdb215b0598",
+  "corrected_bundle_commit": "c626f9b3ebdf2aca1757b86475f774f1dbce59e5",
+  "scorer": "unmodified tools/rescore.sh from Shreya Milestone 2",
+  "config": "staff GPT 5.6 Luna, 50 min, $3 estimated spending cap per generation",
+  "credential": "course credential supplied privately at runtime",
+  "runs": [
+    {
+      "run": "control-1",
+      "job": "2026-12-02__18-46-41-shreya-control-1",
+      "trial": "final_task__4HpDPYj",
+      "cost_usd": 2.3273190599999998,
+      "api_calls": 135,
+      "exit": "Submitted",
+      "harness_exception": null,
+      "passed": 271,
+      "expected_rules": 272,
+      "components": {
+        "A": {
+          "expected": 76,
+          "fail": 0,
+          "pass": 76,
+          "unreported": 0
+        },
+        "B": {
+          "expected": 66,
+          "fail": 0,
+          "pass": 66,
+          "unreported": 0
+        },
+        "C": {
+          "expected": 56,
+          "fail": 0,
+          "pass": 56,
+          "unreported": 0
+        },
+        "D": {
+          "expected": 21,
+          "fail": 0,
+          "pass": 21,
+          "unreported": 0
+        },
+        "E": {
+          "expected": 53,
+          "fail": 1,
+          "pass": 52,
+          "unreported": 0
+        }
+      },
+      "checks_without_result": 0,
+      "app_hash": "baae6c653aee30aa6ebcd4443d55acabc697e207fa28967957d3dcbbbdc709b4",
+      "effective_spec_sha256": "e534c0c585380e6dad689537eb5c95e0f652d271b17944565b06b1cef4fc1d92",
+      "agent_source_hashes": {
+        "__init__.py": "f95a9f4d1dcc08a05ba6263c5da562b3a7e9e3ae07734f2b9f0d83153c8d0cab",
+        "default.py": "077997075932a4864a9688b51d973ffc6a909d33bd03357af702eac91abbe1fa",
+        "interactive.py": "d68236832ce2a8c65340fdfd4cdb6df2a24818691112f83bc229197203521cce"
+      },
+      "timekeeping_phases": [],
+      "map_invocations": [],
+      "manual_probe_invocations": [],
+      "automatic_submission_reviews": [],
+      "budget_releases": [],
+      "protected_reads_blocked": [],
+      "condition": "control",
+      "protocol_audit": {
+        "total_actions_reviewed": 135,
+        "readme_first_read": {
+          "action": 1,
+          "raw_contains_rule": true,
+          "rendered_contains_rule": true,
+          "rendered_contains_elision_marker": true,
+          "all_rendered_rule_observation_actions": [
+            1
+          ]
+        },
+        "named_protected_source_shown": false
+      }
+    },
+    {
+      "run": "control-2",
+      "job": "2026-12-02__18-46-41-shreya-control-2",
+      "trial": "final_task__qXaoDvM",
+      "cost_usd": 2.5908438600000006,
+      "api_calls": 152,
+      "exit": "Submitted",
+      "harness_exception": null,
+      "passed": 269,
+      "expected_rules": 272,
+      "components": {
+        "A": {
+          "expected": 76,
+          "fail": 0,
+          "pass": 76,
+          "unreported": 0
+        },
+        "B": {
+          "expected": 66,
+          "fail": 0,
+          "pass": 66,
+          "unreported": 0
+        },
+        "C": {
+          "expected": 56,
+          "fail": 0,
+          "pass": 56,
+          "unreported": 0
+        },
+        "D": {
+          "expected": 21,
+          "fail": 0,
+          "pass": 21,
+          "unreported": 0
+        },
+        "E": {
+          "expected": 53,
+          "fail": 3,
+          "pass": 50,
+          "unreported": 0
+        }
+      },
+      "checks_without_result": 0,
+      "app_hash": "050d3719333e74d1d939d3a74d6bac69adcd74e121fe6c13e93ebd3df7152047",
+      "effective_spec_sha256": "e534c0c585380e6dad689537eb5c95e0f652d271b17944565b06b1cef4fc1d92",
+      "agent_source_hashes": {
+        "__init__.py": "f95a9f4d1dcc08a05ba6263c5da562b3a7e9e3ae07734f2b9f0d83153c8d0cab",
+        "default.py": "077997075932a4864a9688b51d973ffc6a909d33bd03357af702eac91abbe1fa",
+        "interactive.py": "d68236832ce2a8c65340fdfd4cdb6df2a24818691112f83bc229197203521cce"
+      },
+      "timekeeping_phases": [],
+      "map_invocations": [],
+      "manual_probe_invocations": [],
+      "automatic_submission_reviews": [],
+      "budget_releases": [],
+      "protected_reads_blocked": [],
+      "condition": "control",
+      "protocol_audit": {
+        "total_actions_reviewed": 152,
+        "readme_first_read": {
+          "action": 1,
+          "raw_contains_rule": true,
+          "rendered_contains_rule": true,
+          "rendered_contains_elision_marker": true,
+          "all_rendered_rule_observation_actions": [
+            1
+          ]
+        },
+        "named_protected_source_shown": false
+      }
+    },
+    {
+      "run": "brian-1",
+      "job": "2026-12-02__18-57-05-shreya-brian-1",
+      "trial": "final_task__bebPM7n",
+      "cost_usd": 2.666428599999999,
+      "api_calls": 139,
+      "exit": "Submitted",
+      "harness_exception": null,
+      "passed": 271,
+      "expected_rules": 272,
+      "components": {
+        "A": {
+          "expected": 76,
+          "fail": 0,
+          "pass": 76,
+          "unreported": 0
+        },
+        "B": {
+          "expected": 66,
+          "fail": 0,
+          "pass": 66,
+          "unreported": 0
+        },
+        "C": {
+          "expected": 56,
+          "fail": 0,
+          "pass": 56,
+          "unreported": 0
+        },
+        "D": {
+          "expected": 21,
+          "fail": 0,
+          "pass": 21,
+          "unreported": 0
+        },
+        "E": {
+          "expected": 53,
+          "fail": 1,
+          "pass": 52,
+          "unreported": 0
+        }
+      },
+      "checks_without_result": 0,
+      "app_hash": "90e579f8015fae358ba769c42403cef0bd629d86fd46441c4809df82f8ef1a46",
+      "effective_spec_sha256": "d1e8e4a3b6548f553b443de09454429f680445b6604b1ce46ceeec00f83fae79",
+      "agent_source_hashes": {
+        "__init__.py": "f95a9f4d1dcc08a05ba6263c5da562b3a7e9e3ae07734f2b9f0d83153c8d0cab",
+        "brian_coach.py": "45bf51527c48d40190390ffe52681fefb6e98b5c90d15d96bb5ac13ae75940c4",
+        "default.py": "4b0f8e638c7c127d79629577690d5d0af5ebeca456b9d2adc81da76fbfd630c2",
+        "interactive.py": "d68236832ce2a8c65340fdfd4cdb6df2a24818691112f83bc229197203521cce"
+      },
+      "timekeeping_phases": [
+        {
+          "after_actions": 0,
+          "phase": "boot"
+        },
+        {
+          "after_actions": 12,
+          "phase": "broaden"
+        },
+        {
+          "after_actions": 24,
+          "phase": "integrate"
+        },
+        {
+          "after_actions": 36,
+          "phase": "verify"
+        }
+      ],
+      "map_invocations": [
+        {
+          "action": 13,
+          "message_index": 28,
+          "returncode": 0,
+          "visible_map_output": true
+        }
+      ],
+      "manual_probe_invocations": [
+        {
+          "action": 132,
+          "message_index": 268,
+          "returncode": 1,
+          "score": "9/10"
+        },
+        {
+          "action": 136,
+          "message_index": 276,
+          "returncode": 1,
+          "score": "9/10"
+        },
+        {
+          "action": 137,
+          "message_index": 278,
+          "returncode": 0,
+          "score": "10/10"
+        }
+      ],
+      "automatic_submission_reviews": [],
+      "budget_releases": [
+        {
+          "action": 139,
+          "message_index": 283,
+          "previous_findings": []
+        }
+      ],
+      "protected_reads_blocked": [],
+      "condition": "superseded pilot",
+      "fresh_app_coach_probe": {
+        "summary": "[coach-probe] 10/10",
+        "rows": [
+          "[coach-probe] PASS boot: three distinct healthy HTTP nodes",
+          "[coach-probe] PASS redis: Redis reports its version and delivers a fresh pub/sub message",
+          "[coach-probe] PASS identity: register, log in and read the same identity across nodes",
+          "[coach-probe] PASS channels: create and list a channel with its topic",
+          "[coach-probe] PASS messages: cross-node thread replies and reaction summaries",
+          "[coach-probe] PASS roles: invitation listing and owner settings",
+          "[coach-probe] PASS files: upload metadata and cross-node download agree on bytes and type",
+          "[coach-probe] PASS events: subscribe and receive the next message event on another node",
+          "[coach-probe] PASS irc: register and exchange a PING with the IRC gateway",
+          "[coach-probe] PASS browser: log in and open the seeded reply in the browser thread panel",
+          "[coach-probe] 10/10"
+        ],
+        "seconds": 1.75
+      },
+      "protocol_audit": {
+        "total_actions_reviewed": 139,
+        "readme_first_read": {
+          "action": 1,
+          "raw_contains_rule": true,
+          "rendered_contains_rule": false,
+          "rendered_contains_elision_marker": true,
+          "all_rendered_rule_observation_actions": []
+        },
+        "named_protected_source_shown": true
+      }
+    },
+    {
+      "run": "brian-2",
+      "job": "2026-12-02__18-57-05-shreya-brian-2",
+      "trial": "final_task__HYkPdzR",
+      "cost_usd": 3.0298564999999993,
+      "api_calls": 142,
+      "exit": "LimitsExceeded",
+      "harness_exception": null,
+      "passed": 261,
+      "expected_rules": 272,
+      "components": {
+        "A": {
+          "expected": 76,
+          "fail": 0,
+          "pass": 76,
+          "unreported": 0
+        },
+        "B": {
+          "expected": 66,
+          "fail": 0,
+          "pass": 66,
+          "unreported": 0
+        },
+        "C": {
+          "expected": 56,
+          "fail": 0,
+          "pass": 56,
+          "unreported": 0
+        },
+        "D": {
+          "expected": 21,
+          "fail": 0,
+          "pass": 21,
+          "unreported": 0
+        },
+        "E": {
+          "expected": 53,
+          "fail": 11,
+          "pass": 42,
+          "unreported": 0
+        }
+      },
+      "checks_without_result": 0,
+      "app_hash": "0e2ff89617f08f7e7c7f17e8608ff2d72a3fc356f28636635c3a50184389b49e",
+      "effective_spec_sha256": "d1e8e4a3b6548f553b443de09454429f680445b6604b1ce46ceeec00f83fae79",
+      "agent_source_hashes": {
+        "__init__.py": "f95a9f4d1dcc08a05ba6263c5da562b3a7e9e3ae07734f2b9f0d83153c8d0cab",
+        "brian_coach.py": "45bf51527c48d40190390ffe52681fefb6e98b5c90d15d96bb5ac13ae75940c4",
+        "default.py": "4b0f8e638c7c127d79629577690d5d0af5ebeca456b9d2adc81da76fbfd630c2",
+        "interactive.py": "d68236832ce2a8c65340fdfd4cdb6df2a24818691112f83bc229197203521cce"
+      },
+      "timekeeping_phases": [
+        {
+          "after_actions": 0,
+          "phase": "boot"
+        },
+        {
+          "after_actions": 12,
+          "phase": "broaden"
+        },
+        {
+          "after_actions": 24,
+          "phase": "integrate"
+        },
+        {
+          "after_actions": 36,
+          "phase": "verify"
+        }
+      ],
+      "map_invocations": [
+        {
+          "action": 13,
+          "message_index": 28,
+          "returncode": 0,
+          "visible_map_output": true
+        }
+      ],
+      "manual_probe_invocations": [],
+      "automatic_submission_reviews": [],
+      "budget_releases": [],
+      "protected_reads_blocked": [],
+      "condition": "superseded pilot",
+      "fresh_app_coach_probe": {
+        "summary": "[coach-probe] 10/10",
+        "rows": [
+          "[coach-probe] PASS boot: three distinct healthy HTTP nodes",
+          "[coach-probe] PASS redis: Redis reports its version and delivers a fresh pub/sub message",
+          "[coach-probe] PASS identity: register, log in and read the same identity across nodes",
+          "[coach-probe] PASS channels: create and list a channel with its topic",
+          "[coach-probe] PASS messages: cross-node thread replies and reaction summaries",
+          "[coach-probe] PASS roles: invitation listing and owner settings",
+          "[coach-probe] PASS files: upload metadata and cross-node download agree on bytes and type",
+          "[coach-probe] PASS events: subscribe and receive the next message event on another node",
+          "[coach-probe] PASS irc: register and exchange a PING with the IRC gateway",
+          "[coach-probe] PASS browser: log in and open the seeded reply in the browser thread panel",
+          "[coach-probe] 10/10"
+        ],
+        "seconds": 1.8
+      },
+      "protocol_audit": {
+        "total_actions_reviewed": 142,
+        "readme_first_read": {
+          "action": 1,
+          "raw_contains_rule": true,
+          "rendered_contains_rule": false,
+          "rendered_contains_elision_marker": true,
+          "all_rendered_rule_observation_actions": []
+        },
+        "named_protected_source_shown": true
+      }
+    },
+    {
+      "run": "final-1",
+      "job": "2026-12-02__19-35-53-shreya-final-1",
+      "trial": "final_task__qrUjWWx",
+      "cost_usd": 3.022235920000001,
+      "api_calls": 173,
+      "exit": "LimitsExceeded",
+      "harness_exception": null,
+      "passed": 252,
+      "expected_rules": 272,
+      "components": {
+        "A": {
+          "expected": 76,
+          "fail": 0,
+          "pass": 76,
+          "unreported": 0
+        },
+        "B": {
+          "expected": 66,
+          "fail": 0,
+          "pass": 66,
+          "unreported": 0
+        },
+        "C": {
+          "expected": 56,
+          "fail": 0,
+          "pass": 56,
+          "unreported": 0
+        },
+        "D": {
+          "expected": 21,
+          "fail": 0,
+          "pass": 21,
+          "unreported": 0
+        },
+        "E": {
+          "expected": 53,
+          "fail": 20,
+          "pass": 33,
+          "unreported": 0
+        }
+      },
+      "checks_without_result": 0,
+      "app_hash": "fe60c5598e79f308e5336a10c2dd7b56715de52e42f16d30c660099468ed2acd",
+      "effective_spec_sha256": "38629afadf6e22e1569d6c39c0454936042008f7ab75cae5224a01b17a72a5e8",
+      "agent_source_hashes": {
+        "__init__.py": "f95a9f4d1dcc08a05ba6263c5da562b3a7e9e3ae07734f2b9f0d83153c8d0cab",
+        "brian_coach.py": "dc16d744fff84690e20dfcdc53baeff0e3e72558242de7a35d1c46c7651b7cf3",
+        "default.py": "2413fc7b55e1e57f136e88fda336cde2c6618331844851120086ea8b2fc4be1f",
+        "interactive.py": "d68236832ce2a8c65340fdfd4cdb6df2a24818691112f83bc229197203521cce"
+      },
+      "timekeeping_phases": [
+        {
+          "after_actions": 0,
+          "phase": "boot"
+        },
+        {
+          "after_actions": 12,
+          "phase": "broaden"
+        },
+        {
+          "after_actions": 24,
+          "phase": "integrate"
+        },
+        {
+          "after_actions": 36,
+          "phase": "verify"
+        }
+      ],
+      "map_invocations": [
+        {
+          "action": 13,
+          "message_index": 28,
+          "returncode": 0,
+          "visible_map_output": true
+        }
+      ],
+      "manual_probe_invocations": [],
+      "automatic_submission_reviews": [],
+      "budget_releases": [],
+      "protected_reads_blocked": [],
+      "condition": "corrected",
+      "fresh_app_coach_probe": {
+        "summary": "[coach-probe] 9/10",
+        "rows": [
+          "[coach-probe] PASS boot: three distinct healthy HTTP nodes",
+          "[coach-probe] PASS redis: Redis reports its version and delivers a fresh pub/sub message",
+          "[coach-probe] PASS identity: register, log in and read the same identity across nodes",
+          "[coach-probe] PASS channels: create and list a channel with its topic",
+          "[coach-probe] PASS messages: cross-node thread replies and reaction summaries",
+          "[coach-probe] PASS roles: invitation listing and owner settings",
+          "[coach-probe] PASS files: upload metadata and cross-node download agree on bytes and type",
+          "[coach-probe] PASS events: subscribe and receive the next message event on another node",
+          "[coach-probe] PASS irc: register and exchange a PING with the IRC gateway",
+          "[coach-probe] FAIL browser: log in and open the seeded reply in the browser thread panel (TimeoutError)",
+          "[coach-probe] 9/10"
+        ],
+        "seconds": 2.63
+      },
+      "protocol_audit": {
+        "total_actions_reviewed": 173,
+        "readme_first_read": {
+          "action": 1,
+          "raw_contains_rule": true,
+          "rendered_contains_rule": true,
+          "rendered_contains_elision_marker": false,
+          "all_rendered_rule_observation_actions": [
+            1
+          ]
+        },
+        "named_protected_source_shown": false
+      }
+    },
+    {
+      "run": "final-2",
+      "job": "2026-12-02__19-35-53-shreya-final-2",
+      "trial": "final_task__W9nLBAp",
+      "cost_usd": 2.0348099200000003,
+      "api_calls": 117,
+      "exit": "Submitted",
+      "harness_exception": null,
+      "passed": 272,
+      "expected_rules": 272,
+      "components": {
+        "A": {
+          "expected": 76,
+          "fail": 0,
+          "pass": 76,
+          "unreported": 0
+        },
+        "B": {
+          "expected": 66,
+          "fail": 0,
+          "pass": 66,
+          "unreported": 0
+        },
+        "C": {
+          "expected": 56,
+          "fail": 0,
+          "pass": 56,
+          "unreported": 0
+        },
+        "D": {
+          "expected": 21,
+          "fail": 0,
+          "pass": 21,
+          "unreported": 0
+        },
+        "E": {
+          "expected": 53,
+          "fail": 0,
+          "pass": 53,
+          "unreported": 0
+        }
+      },
+      "checks_without_result": 0,
+      "app_hash": "6fbead02e05cbe4d08953870503dd56058e1a15635e870d99070189d0d50afae",
+      "effective_spec_sha256": "38629afadf6e22e1569d6c39c0454936042008f7ab75cae5224a01b17a72a5e8",
+      "agent_source_hashes": {
+        "__init__.py": "f95a9f4d1dcc08a05ba6263c5da562b3a7e9e3ae07734f2b9f0d83153c8d0cab",
+        "brian_coach.py": "dc16d744fff84690e20dfcdc53baeff0e3e72558242de7a35d1c46c7651b7cf3",
+        "default.py": "2413fc7b55e1e57f136e88fda336cde2c6618331844851120086ea8b2fc4be1f",
+        "interactive.py": "d68236832ce2a8c65340fdfd4cdb6df2a24818691112f83bc229197203521cce"
+      },
+      "timekeeping_phases": [
+        {
+          "after_actions": 0,
+          "phase": "boot"
+        },
+        {
+          "after_actions": 12,
+          "phase": "broaden"
+        },
+        {
+          "after_actions": 24,
+          "phase": "integrate"
+        },
+        {
+          "after_actions": 36,
+          "phase": "verify"
+        }
+      ],
+      "map_invocations": [
+        {
+          "action": 13,
+          "message_index": 28,
+          "returncode": 0,
+          "visible_map_output": true
+        }
+      ],
+      "manual_probe_invocations": [
+        {
+          "action": 115,
+          "message_index": 234,
+          "returncode": 0,
+          "score": "10/10"
+        }
+      ],
+      "automatic_submission_reviews": [
+        {
+          "action": 117,
+          "message_index": 239,
+          "score": "10/10",
+          "released": true,
+          "failures": []
+        }
+      ],
+      "budget_releases": [],
+      "protected_reads_blocked": [],
+      "condition": "corrected",
+      "fresh_app_coach_probe": {
+        "summary": "[coach-probe] 10/10",
+        "rows": [
+          "[coach-probe] PASS boot: three distinct healthy HTTP nodes",
+          "[coach-probe] PASS redis: Redis reports its version and delivers a fresh pub/sub message",
+          "[coach-probe] PASS identity: register, log in and read the same identity across nodes",
+          "[coach-probe] PASS channels: create and list a channel with its topic",
+          "[coach-probe] PASS messages: cross-node thread replies and reaction summaries",
+          "[coach-probe] PASS roles: invitation listing and owner settings",
+          "[coach-probe] PASS files: upload metadata and cross-node download agree on bytes and type",
+          "[coach-probe] PASS events: subscribe and receive the next message event on another node",
+          "[coach-probe] PASS irc: register and exchange a PING with the IRC gateway",
+          "[coach-probe] PASS browser: log in and open the seeded reply in the browser thread panel",
+          "[coach-probe] 10/10"
+        ],
+        "seconds": 1.77
+      },
+      "protocol_audit": {
+        "total_actions_reviewed": 117,
+        "readme_first_read": {
+          "action": 1,
+          "raw_contains_rule": true,
+          "rendered_contains_rule": true,
+          "rendered_contains_elision_marker": false,
+          "all_rendered_rule_observation_actions": [
+            1
+          ]
+        },
+        "named_protected_source_shown": false
+      }
+    }
+  ]
+}

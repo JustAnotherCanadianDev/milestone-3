@@ -1,0 +1,19 @@
+[contract-map] Source evidence by area. Prioritize unobserved names and verify behavior live.
+Auth: 2/3 seen
+  Probable, verify live: GET /api/auth/me (segment guard without an exact length)
+Health: 1/1 seen
+Profiles: 2/2 seen
+Workspaces: 7/7 seen
+Channels: 10/10 seen
+Messages, threads, reactions: 7/7 seen
+DMs: 1/1 seen
+Files: 3/3 seen
+Search and read state: 2/3 seen
+  Probable, verify live: GET /api/search (segment guard without an exact length)
+Groups and invitations: 8/8 seen
+Browser entry: 1/1 seen
+Initial UI hooks: 52/52 seen
+Data-dependent UI hooks: 13/14 seen | inspect channel-member-row
+Next: exercise an uncertain route or UI control in the running app. Compare the actual result to its contract.
+Computed routes, generated UI and cross-file mounts may be missed.
+A matching declaration or selector reference does not establish a working response or rendered element.

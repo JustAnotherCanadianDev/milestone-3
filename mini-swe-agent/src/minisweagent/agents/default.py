@@ -12,6 +12,8 @@ from jinja2 import StrictUndefined, Template
 from pydantic import BaseModel
 
 from minisweagent import Environment, Model, __version__
+from minisweagent.agents.brian_coach import BudgetCoach
+from minisweagent.exceptions import Submitted
 from minisweagent.exceptions import FormatError, InterruptAgentFlow, LimitsExceeded, TimeExceeded
 from minisweagent.utils.serialize import recursive_merge
 
@@ -52,6 +54,7 @@ class DefaultAgent:
         self.cost = 0.0
         self.n_calls = 0
         self.n_consecutive_format_errors = 0
+        self.brian_coach = BudgetCoach.from_spec()
         self._start_time = time.time()
 
     def get_template_vars(self, **kwargs) -> dict:
@@ -156,7 +159,19 @@ class DefaultAgent:
 
     def step(self) -> list[dict]:
         """Query the LM, execute actions."""
-        return self.execute_actions(self.query())
+        message = self.query()
+        if self.brian_coach is not None:
+            blocked = self.brian_coach.guard_check_source(self, message)
+            if blocked is not None:
+                return blocked
+        try:
+            return self.execute_actions(message)
+        except Submitted:
+            if self.brian_coach is not None:
+                deferred = self.brian_coach.review(self)
+                if deferred is not None:
+                    return deferred
+            raise
 
     def query(self) -> dict:
         """Query the model and return model messages. Override to add hooks."""
@@ -176,6 +191,8 @@ class DefaultAgent:
                     "extra": {"exit_status": "TimeExceeded", "submission": ""},
                 }
             )
+        if self.brian_coach is not None:
+            self.brian_coach.announce_phase(self)
         self.n_calls += 1
         message = self.model.query(self.messages)
         self.cost += message.get("extra", {}).get("cost", 0.0)

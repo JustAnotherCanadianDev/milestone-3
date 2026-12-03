@@ -1,3 +1,54 @@
+# Milestone 3 · Contract map and budget coach
+
+This fork adds Brian He’s map and coach to [Shreya Amalapurapu’s Run 5.3](https://github.com/ShreyaAmalapurapu/Coding-Agents-Milestone-2/tree/527e49c8a5ea57c7f9a044b04a58d5c3c90f580e/spec-copies/5.3). The tools run alongside her 24-step workflow.
+
+- The [contract map](tasks/slack-clone-course/course-staff-files/final_task/environment/milestone-specs/milestone-3-specs/contract_map.py) checks the generated code for required API routes and browser controls. It distinguishes direct matches, probable matches and gaps.
+- The [budget coach](mini-swe-agent/src/minisweagent/agents/brian_coach.py) reminds the agent to test its work. When the agent requests submission and has enough budget left, the coach runs [ten live checks](tasks/slack-clone-course/course-staff-files/final_task/environment/milestone-specs/milestone-3-specs/coach_probe.py) and can defer submission for repairs.
+
+Both tools are active in this checkout. The [agent guide](tasks/slack-clone-course/course-staff-files/final_task/environment/milestone-specs/milestone-3-specs/brian-guide.md) explains how they fit into the existing steps.
+
+## Run Milestone 3
+
+Use Bash with Docker running and uv installed. From the repository root, enter the course key at the silent prompt. The official Milestone 3 launcher starts GPT 5.6 Luna on an empty app with a 50-minute limit and a $3 estimated spending cap.
+
+```bash
+read -r -s -p 'Course OpenAI key: ' OPENAI_API_KEY
+echo
+export OPENAI_API_KEY
+(cd tasks/slack-clone-course/student-files && ./run_student_openai.sh 3)
+unset OPENAI_API_KEY
+```
+
+To run the offline regression tests from this checkout, use the following command.
+
+```bash
+uv run --no-project --python 3.13 --with ./mini-swe-agent --with requests --with 'websockets>=13' python -m unittest discover -s tests -v
+```
+
+## Merge into the team checkout
+
+Run the [installer](tools/install_map_coach.py) from this fork, passing the path to the team’s Milestone 3 checkout. The example assumes the team repo is a sibling directory named `team-milestone-3` with an active spec. The first command previews compatibility. The second merges the hooks and adds the tool files to that checkout.
+
+```bash
+python3 tools/install_map_coach.py --repo ../team-milestone-3 --check
+python3 tools/install_map_coach.py --repo ../team-milestone-3
+```
+
+For a clean staff checkout with no active spec, add `--base-spec spec-copies/5.3` to both commands. The installer preserves independent edits to the agent, including a neighboring change to the model call. If edits overlap, review the [hook patch](tools/map_coach_hooks.patch) before merging.
+
+## Results
+
+| Run 5.3 setup | Build 1 | Build 2 | Mean |
+| --- | ---: | ---: | ---: |
+| Original | 271/272 | 269/272 | 270/272 |
+| Map and coach | 252/272 | 272/272 | 262/272 |
+
+The first assisted build hit the spending cap during browser work. The second passed all 272 rules and the coach’s 10/10 submission review. These four builds used an uncompressed agent. [Verification report](rescore/map-coach/README.md) · [Run index](rescore/map-coach/fresh-runs.json)
+
+The original Milestone 2 assignment follows. Its [report](report.md) and [archived graded runs](graded-runs.tsv) describe Shreya’s earlier experiments.
+
+---
+
 ## Milestone 2
 
 In the previous milestone, you wrote specs and checks for components A (roles and invitations)
